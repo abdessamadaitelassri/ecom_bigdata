@@ -1,0 +1,51 @@
+id_produit,nom_produit,categorie,prix_unitaire,stock_disponible
+1,PC Portable Pro 15,Informatique,8900.0,191
+2,Clavier Mecanique RGB,Informatique,650.0,227
+3,Souris Sans Fil Ergonomique,Informatique,320.0,238
+4,Ecran 27 Pouces 4K,Informatique,3400.0,95
+5,Disque SSD NVMe 1To,Informatique,950.0,162
+6,Casque Gaming Surround,Informatique,780.0,116
+7,Webcam Full HD,Informatique,450.0,75
+8,Hub USB-C 7-en-1,Informatique,290.0,168
+9,Tablette Graphique,Informatique,1200.0,207
+10,Support PC Aluminium,Informatique,240.0,247
+11,Smartphone X14 128Go,Telephonie,6200.0,19
+12,Smartphone Nova 256Go,Telephonie,4500.0,24
+13,Ecouteurs Bluetooth ANC,Telephonie,1100.0,176
+14,Chargeur Rapide 65W,Telephonie,280.0,168
+15,Batterie Externe 20000mAh,Telephonie,390.0,108
+16,Montre Connectee Fit,Telephonie,1450.0,98
+17,Coque Silicone Renforcee,Telephonie,120.0,136
+18,Verre Trempe HD,Telephonie,80.0,210
+19,Support Voiture Magnetique,Telephonie,150.0,196
+20,Cable USB-C Tresse 2m,Telephonie,95.0,178
+21,Machine a Cafe Expresso,Maison & Cuisine,2300.0,45
+22,Air Fryer 5L Digital,Maison & Cuisine,1250.0,248
+23,Aspirateur Robot Smart,Maison & Cuisine,3100.0,12
+24,Mixeur Plongeant Pro,Maison & Cuisine,480.0,41
+25,Bouilloire Electrique Inox,Maison & Cuisine,310.0,222
+26,Lampe LED Tactile,Maison & Cuisine,220.0,160
+27,Purificateur d'Air,Maison & Cuisine,1850.0,178
+28,Balance de Cuisine Digitale,Maison & Cuisine,160.0,205
+29,Fer a Repasser Vapeur,Maison & Cuisine,520.0,117
+30,Set Couteaux Chef 6pcs,Maison & Cuisine,430.0,13
+31,Sac a Dos Urbain Impermeable,Mode & Accessoires,490.0,37
+32,Montre Classique Cuir,Mode & Accessoires,850.0,22
+33,Lunettes de Soleil Polarisees,Mode & Accessoires,360.0,65
+34,Baskets Running Confort,Mode & Accessoires,790.0,204
+35,Veste Legere Coupe-Vent,Mode & Accessoires,640.0,170
+36,Portefeuille Cuir RFID,Mode & Accessoires,270.0,98
+37,Casquette Sport,Mode & Accessoires,140.0,97
+38,Ceinture Cuir Veritable,Mode & Accessoires,210.0,103
+39,Valise Cabine Rigide,Mode & Accessoires,920.0,248
+40,Echarpe Laine Douce,Mode & Accessoires,190.0,150
+41,Tapis de Yoga Antiderapant,Sport & Loisirs,230.0,13
+42,Halteres Reglables 20kg,Sport & Loisirs,680.0,159
+43,Gourde Isotherme 1L,Sport & Loisirs,175.0,44
+44,Corde a Sauter Compteur,Sport & Loisirs,110.0,178
+45,Ballon de Football Pro,Sport & Loisirs,260.0,120
+46,Sac de Sport 45L,Sport & Loisirs,340.0,247
+47,Raquette de Padel Carbone,Sport & Loisirs,1350.0,99
+48,Gants de Musculation,Sport & Loisirs,130.0,100
+49,Velo d'Appartement Pliable,Sport & Loisirs,2900.0,118
+50,Bande Elastique Resistance,Sport & Loisirs,145.0,200

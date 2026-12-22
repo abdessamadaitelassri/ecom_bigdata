@@ -1,0 +1,6 @@
+pyspark==3.5.3
+graphframes>=0.6
+pandas>=2.0.0
+pyarrow>=14.0.0
+streamlit>=1.30.0
+jupyter>=1.0.0
